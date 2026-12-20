@@ -1,0 +1,24 @@
+{
+  "name": "Yum!",
+  "short_name": "Yum!",
+  "description": "La cucina di casa: dispensa, cena, spesa e cronologia annullabile.",
+  "lang": "it",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF6EB",
+  "theme_color": "#FFF6EB",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-maschera-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Dispensa", "url": "./#dispensa", "icons": [{ "src": "icone/icona-192.png", "sizes": "192x192" }] },
+    { "name": "Spesa", "url": "./#spesa", "icons": [{ "src": "icone/icona-192.png", "sizes": "192x192" }] }
+  ]
+}
